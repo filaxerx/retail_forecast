@@ -1,0 +1,28 @@
+training:
+  input_path: "data/03_features/modeling_dataset.parquet"
+  model_output_path: "data/04_predictions/lgbm_model.txt"
+  valid_pred_output_path: "data/04_predictions/validation_predictions.parquet"
+  metrics_output_path: "data/06_metrics/model_results_day4.csv"
+  baseline_output_path: "data/06_metrics/baseline_results.csv"
+  train_end_date: "2025-10-31"
+  valid_start_date: "2025-11-01"
+  valid_end_date: "2025-12-31"
+  seed: 4022026
+  num_boost_round: 500
+  early_stopping_rounds: 50
+
+inference:
+  modeling_input_path: "data/03_features/modeling_dataset.parquet"
+  model_path: "data/04_predictions/lgbm_model.txt"
+  forecast_parquet_path: "data/05_bi/forecast_2026.parquet"
+  forecast_csv_path: "data/05_bi/forecast_2026.csv"
+  start_date: "2026-01-01"
+  end_date: "2026-12-31"
+  annual_inflation: 0.03
+
+dataset:
+  raw_input_path: "data/01_raw/data_xyz_foods.csv"
+  fact_output_path: "data/02_preprocessed/fact_sales_daily_clean.parquet"
+  dim_product_path: "data/02_preprocessed/dim_product.csv"
+  dim_store_path: "data/02_preprocessed/dim_store.csv"
+  dim_calendar_path: "data/02_preprocessed/dim_calendar.csv"

@@ -1,0 +1,61 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+env/
+.env.*
+
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Data (GENERATED)
+# =========================
+data/01_raw/*.csv
+data/02_preprocessed/*
+data/03_features/*
+data/04_predictions/*
+data/05_bi/*
+data/06_metrics/*
+
+# Keep folder structure
+!data/02_preprocessed/.gitkeep
+!data/03_features/.gitkeep
+!data/04_predictions/.gitkeep
+!data/05_bi/.gitkeep
+!data/06_metrics/.gitkeep
+
+# =========================
+# Models
+# =========================
+*.txt
+*.bin
+*.pkl
+
+# =========================
+# Logs / temp
+# =========================
+logs/
+tmp/
+
+# =========================
+# Coverage / tests
+# =========================
+.coverage
+htmlcov/
